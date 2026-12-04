@@ -12,7 +12,7 @@ date: "2026-08-05"
   }
 </style>
 
-I am Peter Morris, a senior C# and .NET contractor with over 30 years of commercial experience. I help
+I am Peter Morris. I am based in the UK, and a senior C# and .NET contractor with over 30 years of commercial experience. I help
 organisations build new C#/Blazor applications, modernise ageing code bases, and get the most out of the .NET platform.
 If you are reading this site, you already know that I am the author of Blazor-University.
 
